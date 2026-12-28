@@ -1,1 +1,0 @@
-(()=>{const e=document.querySelector(".marketingNav"),n=document.querySelector("[data-marketing-nav-sentinel]");if(!e||!n||"function"!=typeof window.IntersectionObserver)return;new window.IntersectionObserver(([n])=>{e.classList.toggle("marketingNav--scrolled",!n.isIntersecting)}).observe(n)})();
