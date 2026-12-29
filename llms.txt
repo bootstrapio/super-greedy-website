@@ -18,10 +18,11 @@
   - [What is a Drop?](https://supergreedy.com/#home-faq-item-1): A Drop is a new strategy to test in the Super Greedy simulator. Drop 001 is Ignition, and its strategy is Trend Detection.
   - [Does a Drop trade real money?](https://supergreedy.com/#home-faq-item-2): No. A Drop trades a simulated account at real-time market prices.
   - [How much does a Drop cost?](https://supergreedy.com/#home-faq-item-3): One Drop costs $20 once. All Access costs $15/month and includes Ignition and every new Drop.
-  - [What do I need to run a Drop?](https://supergreedy.com/#home-faq-item-4): A Mac or Windows computer, an internet connection, and a Super Greedy account. Real-time crypto prices need no other account. Some other markets need your own market data account.
-  - [How do I get a Drop?](https://supergreedy.com/#home-faq-item-5): Choose a plan above and pay on Stripe's secure checkout. Then open Super Greedy and sign in with the email you used at checkout.
-  - [Do simulated results show what I would earn?](https://supergreedy.com/#home-faq-item-6): No. Simulated results are not earnings, and past performance does not guarantee future results.
-  - [Is this financial advice?](https://supergreedy.com/#home-faq-item-7): No. Super Greedy is for testing and learning about strategies.
+  - [What does lifetime access mean?](https://supergreedy.com/#home-faq-item-4): A one-time purchase gives you lifetime access to that Drop. Monthly access includes every Drop while your subscription is active.
+  - [What do I need to run a Drop?](https://supergreedy.com/#home-faq-item-5): A Mac or Windows computer, an internet connection, and a Super Greedy account. Real-time crypto prices need no other account. Some other markets need your own market data account.
+  - [How do I get a Drop?](https://supergreedy.com/#home-faq-item-6): Choose a plan above and pay on Stripe's secure checkout. Then open Super Greedy and sign in with the email you used at checkout.
+  - [Do simulated results show what I would earn?](https://supergreedy.com/#home-faq-item-7): No. Simulated results are not earnings, and past performance does not guarantee future results.
+  - [Is this financial advice?](https://supergreedy.com/#home-faq-item-8): No. Super Greedy is for testing and learning about strategies.
 - [Get the Drop. Test the strategy.](https://supergreedy.com/#home-offer): One Drop: $20 once. Every New Drop: $15/month.
 
 ## Contact
