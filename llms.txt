@@ -4,7 +4,7 @@
 - [Super Greedy | Real-Time Trading Strategy Simulator](https://supergreedy.com/): A simulator for trading strategies. Test each Drop's strategy in a simulated account at real-time market prices, on Mac or Windows.
 
 ## Page sections
-- [The Drop has arrived.](https://supergreedy.com/#home-hero): $20 for one, $15/mo for all
+- [The Drop has arrived.](https://supergreedy.com/#home-hero): Choose one Drop or get them all
 - [Real prices. Simulated money.](https://supergreedy.com/#home-drop): Super Greedy is a simulator for trading strategies. Every Drop is a new strategy to test.
 - [Everything you need to simulate a real strategy.](https://supergreedy.com/#home-steps)
   - [Open Super Greedy](https://supergreedy.com/#home-steps-heading-2-item-1): Install Super Greedy on Mac or Windows and sign in.
@@ -12,17 +12,17 @@
   - [Watch It Work](https://supergreedy.com/#home-steps-heading-2-item-3): Follow every trade in a simulated account at real-time market prices.
 - [The strategy behind Ignition.](https://supergreedy.com/#home-strategy): Trend Detection compares price with VWAP, its volume-weighted average. When price crosses that line, the trend may be changing.
 - [One Drop or Every Drop.](https://supergreedy.com/#home-pricing)
-  - [$20 for one Drop](https://supergreedy.com/#home-pricing-heading-2-item-1): Get Ignition, the first Super Greedy Drop. What you get: Watch every trade in real time, Trend Detection strategy, Animated Ignition design.
-  - [$15 a month for every Drop](https://supergreedy.com/#home-pricing-heading-2-item-2): Each month costs less than a single Drop. What you get: Watch every trade in real time, Every strategy while you subscribe, Every animated design.
+  - [One-time for one Drop](https://supergreedy.com/#home-pricing-heading-2-item-1): Get Ignition, the first Super Greedy Drop. What you get: Watch every trade in real time, Trend Detection strategy, Animated Ignition design.
+  - [Monthly for every Drop](https://supergreedy.com/#home-pricing-heading-2-item-2): Access every included Drop while you subscribe. What you get: Watch every trade in real time, Every strategy while you subscribe, Every animated design.
 - [What to know before you start.](https://supergreedy.com/#home-faq)
   - [What is a Drop?](https://supergreedy.com/#home-faq-item-1): A Drop is a new strategy to test in the Super Greedy simulator. Drop 001 is Ignition, and its strategy is Trend Detection.
   - [Does a Drop trade real money?](https://supergreedy.com/#home-faq-item-2): No. A Drop trades a simulated account at real-time market prices.
-  - [How much does a Drop cost?](https://supergreedy.com/#home-faq-item-3): One Drop is $20. Every Drop is $15 a month.
+  - [How much does a Drop cost?](https://supergreedy.com/#home-faq-item-3): Choose a one-time purchase or a monthly subscription. Current prices appear above.
   - [What do I need to run a Drop?](https://supergreedy.com/#home-faq-item-4): A Mac or Windows computer, an internet connection, and a Super Greedy account. Real-time crypto prices need no other account. Some other markets need your own market data account.
-  - [How do I get a Drop?](https://supergreedy.com/#home-faq-item-5): Email hello@supergreedy.com and we will reply with availability. Online checkout is not open yet.
+  - [How do I get a Drop?](https://supergreedy.com/#home-faq-item-5): Choose a plan above, complete checkout, and sign in with the email you used to purchase.
   - [Do simulated results show what I would earn?](https://supergreedy.com/#home-faq-item-6): No. Simulated results are not earnings, and past performance does not guarantee future results.
   - [Is this financial advice?](https://supergreedy.com/#home-faq-item-7): No. Super Greedy is for testing and learning about strategies.
-- [Get the Drop. Test the strategy.](https://supergreedy.com/#home-offer): $20 for one Drop, or $15 a month for every Drop.
+- [Get the Drop. Test the strategy.](https://supergreedy.com/#home-offer): Get one Drop or subscribe to every included Drop.
 
 ## Contact
 - Email: hello@supergreedy.com
