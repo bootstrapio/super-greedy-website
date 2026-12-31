@@ -11,19 +11,19 @@
   - [Enable the Strategy](https://supergreedy.com/#home-steps-heading-2-item-2): Customize the strategy with your own session, bias, and direction.
   - [Watch It Work](https://supergreedy.com/#home-steps-heading-2-item-3): Follow every trade in a simulated account at real-time market prices.
 - [The strategy behind Drop 001.](https://supergreedy.com/#home-strategy): Trend Detection compares price with VWAP, its volume-weighted average. When price crosses that line, the trend may be changing.
-- [One Drop or the Current Drop.](https://supergreedy.com/#home-pricing)
+- [One Drop or Every New Drop.](https://supergreedy.com/#home-pricing)
   - [One-time for one Drop](https://supergreedy.com/#home-pricing-heading-2-item-1): Get Drop 001, the first Super Greedy Drop. What you get: Watch every trade in real time, Trend Detection strategy, Animated Drop 001 design.
-  - [Monthly for the current Drop](https://supergreedy.com/#home-pricing-heading-2-item-2): Access the current Drop while you subscribe. Your access switches when a new Drop is released. What you get: Watch every trade in real time, The current Drop’s strategy, The current Drop’s animated design.
+  - [Monthly for every new Drop](https://supergreedy.com/#home-pricing-heading-2-item-2): Get Drop 001, and every new Drop. What you get: Watch every trade in real time, The current Drop’s strategy, The current Drop’s animated design.
 - [What to know before you start.](https://supergreedy.com/#home-faq)
   - [What is a Drop?](https://supergreedy.com/#home-faq-item-1): A Drop is a new strategy to test in the Super Greedy simulator. Drop 001 is the first Drop, built around Trend Detection.
   - [Does a Drop trade real money?](https://supergreedy.com/#home-faq-item-2): No. A Drop trades a simulated account at real-time market prices.
   - [How much does a Drop cost?](https://supergreedy.com/#home-faq-item-3): You can buy one Drop with a single payment or subscribe monthly to Super Greedy Labs. Current prices appear with the plans on this page when checkout is open.
-  - [What does lifetime access mean?](https://supergreedy.com/#home-faq-item-4): A one-time purchase gives you lifetime access to that Drop. Monthly access includes the current Drop while your subscription is active; it switches when a new Drop is released.
+  - [What does lifetime access mean?](https://supergreedy.com/#home-faq-item-4): One-time purchases include lifetime access to the Drop you buy. Monthly access includes lifetime access to the current Drop, and every new Drop while your subscription is active.
   - [What do I need to run a Drop?](https://supergreedy.com/#home-faq-item-5): A Mac or Windows computer, an internet connection, and a Super Greedy account. Real-time crypto prices need no other account. Some other markets need your own market data account.
   - [How do I get a Drop?](https://supergreedy.com/#home-faq-item-6): Choose a plan on this page. When checkout is open, pay on Stripe's secure checkout, then open Super Greedy and sign in with the email you used.
   - [Do simulated results show what I would earn?](https://supergreedy.com/#home-faq-item-7): No. Simulated results are not earnings, and past performance does not guarantee future results.
   - [Is this financial advice?](https://supergreedy.com/#home-faq-item-8): No. Super Greedy is for testing and learning about strategies.
-- [Get the Drop. Test the strategy.](https://supergreedy.com/#home-offer): Choose one Drop or the current Drop with Super Greedy Labs.
+- [Get the Drop. Test the strategy.](https://supergreedy.com/#home-offer): Get the current Drop, or get all new Drops with Super Greedy Labs.
 
 ## Contact
 - Email: hello@supergreedy.com
