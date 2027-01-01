@@ -1,32 +1,34 @@
 # Super Greedy
 
 ## Pages
-- [Super Greedy | Don’t be busy. Look busy.](https://supergreedy.com/): A live trading dashboard that watches the markets so you look like you do. A real strategy, real-time prices, and simulated money, on Mac or Windows.
+- [Super Greedy | Don’t be busy. Look busy.](https://supergreedy.com/): A free live trading dashboard for Mac and Windows that watches the markets so you look like you do. Real-time prices, a real strategy, and simulated money.
 - [Terms, Privacy & Refunds | Super Greedy](https://supergreedy.com/legal/): Super Greedy terms of use, privacy, billing, and trading risk, including how to cancel, request a refund, or delete your information.
 
 ## Page sections
-- [Don’t be busy. Look busy.](https://supergreedy.com/#home-hero): Every Drop is limited.
+- [Don’t be busy. Look busy.](https://supergreedy.com/#home-hero): Free app. Limited Drops.
 - [It looks busy. It really is.](https://supergreedy.com/#home-drop): A live dashboard for you. It watches the markets so you look like you do.
 - [Open it. Turn it on. Look busy.](https://supergreedy.com/#home-steps)
-  - [Open Super Greedy](https://supergreedy.com/#home-steps-heading-2-item-1): Install Super Greedy on a Mac (M1 or later) or Windows computer and sign in.
+  - [Open Super Greedy](https://supergreedy.com/#home-steps-heading-2-item-1): Install Super Greedy on a Mac or Windows computer and sign in.
   - [Turn Detection On](https://supergreedy.com/#home-steps-heading-2-item-2): Let the strategy look for its next setup. Choose the session, bias, and direction.
-  - [Look Busy](https://supergreedy.com/#home-steps-heading-2-item-3): Your screen does the work. Every trade runs in a simulated account at real-time market prices.
-- [What keeps Drop 001 busy.](https://supergreedy.com/#home-strategy): Trend Detection compares price with VWAP, its volume-weighted average. When price crosses that line, the trend may be changing.
-- [Look busy once. Or every Drop.](https://supergreedy.com/#home-pricing)
-  - [One-time for one Drop](https://supergreedy.com/#home-pricing-heading-2-item-1): Look busy with Drop 001, the first Super Greedy Drop. What you get: Live dashboard at real-time prices, Trend Detection strategy, Drop 001’s dashboard design, Numbered card, limited edition.
-  - [Monthly for every new Drop](https://supergreedy.com/#home-pricing-heading-2-item-2): Look busy with Drop 001, then with every new Drop. What you get: Live dashboard at real-time prices, The current Drop’s strategy, The current Drop’s dashboard design, Numbered card, limited edition.
+  - [Look Busy](https://supergreedy.com/#home-steps-heading-2-item-3): Your screen does the work. Every trade runs on a simulated account.
+- [What keeps your screen busy.](https://supergreedy.com/#home-strategy): Detections that automatically place trades for you, in a simulated account.
+- [Look busy free. Look busier with a Drop.](https://supergreedy.com/#home-pricing): Download Now
+  - [One-time for one Drop](https://supergreedy.com/#home-pricing-heading-2-item-1): Look busier with a limited Drop. What you get: Everything in the free app, A limited Drop design, Lifetime access for Drop 001, Limited and numbered each Drop.
+  - [Monthly for every new Drop](https://supergreedy.com/#home-pricing-heading-2-item-2): Get every new limited Drop. What you get: Everything in the free app, Every new limited Drop design, Lifetime for new Drops collected*, Limited and numbered each new Drop.
 - [Before you look busy.](https://supergreedy.com/#home-faq)
-  - [What is a Drop?](https://supergreedy.com/#home-faq-item-1): A Drop is a live dashboard with its own strategy and its own look. Drop 001 is the first Drop, built around Trend Detection.
-  - [Is Super Greedy just a screensaver?](https://supergreedy.com/#home-faq-item-2): No. Super Greedy is a live dashboard running a real strategy. It follows real-time market prices, finds setups, and trades a simulated account.
-  - [Does a Drop trade real money?](https://supergreedy.com/#home-faq-item-3): No. A Drop trades a simulated account at real-time market prices.
-  - [Are Drops limited?](https://supergreedy.com/#home-faq-item-4): Yes. Each Drop is numbered and limited. Your number is chosen at random and shown on your Drop card.
-  - [How much does a Drop cost?](https://supergreedy.com/#home-faq-item-5): You can buy one Drop with a single payment or subscribe monthly to Super Greedy Labs. Current prices appear with the plans on this page when checkout is open.
-  - [What does lifetime access mean?](https://supergreedy.com/#home-faq-item-6): One-time purchases include lifetime access to the Drop you buy. Monthly access includes lifetime access to the current Drop, and every new Drop while your subscription is active.
-  - [What do I need to run a Drop?](https://supergreedy.com/#home-faq-item-7): A Mac with Apple silicon (M1 or later) or a Windows computer, an internet connection, and a Super Greedy account. Real-time crypto prices need no other account. Some other markets need your own market data account.
-  - [How do I get a Drop?](https://supergreedy.com/#home-faq-item-8): Choose a plan on this page. When checkout is open, pay on Stripe’s secure checkout, then open Super Greedy and sign in with the email you used.
-  - [Do simulated results show what I would earn?](https://supergreedy.com/#home-faq-item-9): No. Simulated results are not earnings, and past performance does not guarantee future results.
-  - [Is this financial advice?](https://supergreedy.com/#home-faq-item-10): No. Super Greedy is for testing and learning about strategies.
-- [Your screen has work to do.](https://supergreedy.com/#home-offer): You don’t. Get the current Drop, or get every new Drop with Super Greedy Labs. Every Drop is numbered and limited.
+  - [Is Super Greedy free?](https://supergreedy.com/#home-faq-item-1): Yes. The free app, Drop 000, includes the live dashboard, Trend Detection, and a simulated account.
+  - [What is a Drop?](https://supergreedy.com/#home-faq-item-2): A Drop is a limited, numbered look for your Super Greedy dashboard. Drop 001 is the first.
+  - [Does a Drop include a new strategy?](https://supergreedy.com/#home-faq-item-3): Trend Detection is included free with the app. If a Drop adds anything more, its card will say so.
+  - [Is Super Greedy just a screensaver?](https://supergreedy.com/#home-faq-item-4): No. Super Greedy is a live dashboard running a real strategy. It follows real-time market prices, finds setups, and trades a simulated account.
+  - [Does a Drop trade real money?](https://supergreedy.com/#home-faq-item-5): No. A Drop trades a simulated account at real-time market prices.
+  - [Are Drops limited?](https://supergreedy.com/#home-faq-item-6): Yes. Each Drop is numbered and limited. Your number is chosen at random and shown on your Drop card.
+  - [How much does a Drop cost?](https://supergreedy.com/#home-faq-item-7): Drop 000 is free. For limited Drops, pay once for one or subscribe monthly to Super Greedy Labs. Current prices appear with the plans on this page when checkout is open.
+  - [What does lifetime access mean?](https://supergreedy.com/#home-faq-item-8): One-time purchases include lifetime access to the Drop you buy. Monthly access includes lifetime access to the current Drop, and every new Drop while your subscription is active.
+  - [What do I need to run a Drop?](https://supergreedy.com/#home-faq-item-9): A Mac with Apple silicon (M1 or later) or a Windows computer, an internet connection, and a Super Greedy account. Super Greedy uses real-time crypto prices, so you don’t need another account.
+  - [How do I start?](https://supergreedy.com/#home-faq-item-10): Download Super Greedy and sign in with your email. To add a Drop, choose a plan on this page when checkout is open, and use the same email at checkout.
+  - [Do simulated results show what I would earn?](https://supergreedy.com/#home-faq-item-11): No. Simulated results are not earnings, and past performance does not guarantee future results.
+  - [Is this financial advice?](https://supergreedy.com/#home-faq-item-12): No. Super Greedy is for testing and learning about strategies.
+- [Your screen has work to do.](https://supergreedy.com/#home-offer): You don’t. Start free, then make it yours with a limited, numbered Drop.
 - [Terms, privacy & refunds](https://supergreedy.com/legal/#legal-intro): A guide to using Super Greedy and managing your purchase. Last updated December 31, 2026.
 - [Terms of use](https://supergreedy.com/legal/#legal-terms): These terms are an agreement between you and Super Greedy (“we”), based in Florida, USA. They cover the Super Greedy website, desktop and web apps, and digital Drops, and include the privacy and refund sections below. By creating an account, buying a Drop or subscription, or using Super Greedy, you agree to them. If you do not agree, do not use Super Greedy.
 - [The digital product](https://supergreedy.com/legal/#legal-product): Super Greedy is software for exploring trading strategies. A Drop includes a strategy and design for use in the simulator. The app and Drops are delivered digitally; no physical product is shipped. Drops are offered in the United States.
